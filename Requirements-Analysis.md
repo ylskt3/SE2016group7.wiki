@@ -9,6 +9,8 @@
 * For general users:
     1. Login and Logout
     2. Ability to create their own profile
+    3. Upload documents (resume, photos)
+
 
 
 
