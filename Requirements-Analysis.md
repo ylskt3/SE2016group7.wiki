@@ -26,9 +26,9 @@
     2.	Contents of users’ documents (resume, email, phone numbers)
     3.	Data of distribution of jobs
         * Locations of jobs
-         b)Companies of jobs
-         c)Specific time of jobs
-         d)Payoff of jobs
+        * Companies of jobs
+        * Specific time of jobs
+        * Payoff of jobs
 
 
 
