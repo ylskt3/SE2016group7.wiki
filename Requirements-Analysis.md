@@ -20,28 +20,28 @@
         	* Searching 
         	* Personal contact information
         	* Notification from others
-       2. For employers:
+        2. For employers:
         	* Login and logout
         	* Notifications from whom applied for jobs.
         	* Function of posting descriptions of available jobs or interns
         	* Function to contact with the applicants
 * Step 3: Data and Constraints
        * For Data Collecting:
-        	Account information for general users and employers (username, password)
-        	Contents of users’ documents (resume, email, phone numbers)
-        	Data of distribution of jobs
-                	Locations of jobs
-                 	Companies of jobs
-                	Specific time of jobs
-                	Payoff of jobs
+        	* Account information for general users and employers (username, password)
+        	* Contents of users’ documents (resume, email, phone numbers)
+        	* Data of distribution of jobs
+                	* Locations of jobs
+                 	* Companies of jobs
+                	* Specific time of jobs
+                	* Payoff of jobs
       * Constraints (non-functional):
-        	Login and logout system.
-        	Data dynamically upgrading.
+        	* Login and logout system.
+        	* Data dynamically upgrading.
 * Step 4:  System constraints and requirements
-        	Internet Accessibility.
-        	Pseudo-LinkedIn account
-        	Portability (ios apps and android apps)
-        	Users’ interfaces (good-looking, easy to use)
+        	* Internet Accessibility.
+        	* Pseudo-LinkedIn account
+        	* Portability (ios apps and android apps)
+        	* Users’ interfaces (good-looking, easy to use)
 
 
 ###System Requirements
