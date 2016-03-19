@@ -12,36 +12,36 @@
 	* Anyone who wants to find a job
 	* Employers
 
-Step 2: Anticipated activities of each users
-•	For general users:
-1.	Login and logout
-2.	Ability to create their own profile
-3.	Upload documents (resume, photos)
-4.	Searching 
-5.	Personal contact information
-6.	Notification from others
-•	For employers:
-1.	Login and logout
-2.	Notifications from whom applied jobs.
-3.	Function of posting descriptions of available jobs or interns
-4.	Function to contact with the applicants
-Step 3: Data and Constraints
-•	For Data Collecting:
-1.	Account information for general users and employers (username, password)
-2.	Contents of users’ documents (resume, email, phone numbers)
-3.	Data of distribution of jobs
-a)	Locations of jobs
-b)	Companies of jobs
-c)	Specific time of jobs
-d)	Payoff of jobs
-•	Constraints (non-functional):
-1.	Login and logout system.
-2.	Data dynamically upgrading.
-Step 4:  System constraints and requirements
-•	Internet Accessibility.
-•	Pseudo-LinkedIn account
-•	Portability (ios apps and android apps)
-•	Users’ interfaces (good-looking, easy to use)
+* Step 2: Anticipated activities of each users
+	* For general users:
+        	Login and logout
+        	Ability to create their own profile
+        	Upload documents (resume, photos)
+        	Searching 
+        	Personal contact information
+        	Notification from others
+       	* For employers:
+        	Login and logout
+        	Notifications from whom applied for jobs.
+        	Function of posting descriptions of available jobs or interns
+        	Function to contact with the applicants
+* Step 3: Data and Constraints
+       * For Data Collecting:
+        	Account information for general users and employers (username, password)
+        	Contents of users’ documents (resume, email, phone numbers)
+        	Data of distribution of jobs
+                	Locations of jobs
+                 	Companies of jobs
+                	Specific time of jobs
+                	Payoff of jobs
+      * Constraints (non-functional):
+        	Login and logout system.
+        	Data dynamically upgrading.
+* Step 4:  System constraints and requirements
+        	Internet Accessibility.
+        	Pseudo-LinkedIn account
+        	Portability (ios apps and android apps)
+        	Users’ interfaces (good-looking, easy to use)
 
 
 ###System Requirements
