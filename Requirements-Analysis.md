@@ -16,17 +16,21 @@
 
 * For employers:
     1.	Login and logout
-    2.	Notifications from whom applied jobs.
+    2.	Notifications from whom applied for jobs.
     3.	Function of posting descriptions of available jobs or interns
     4.	Function to contact with the applicants
 
+###Data and Constraints
+* For Data collections:
+    1.	Account information for general users and employers (username, password)
+    2.	Contents of users’ documents (resume, email, phone numbers)
+    3.	Data of distribution of jobs
+         a)	Locations of jobs
+         b)	Companies of jobs
+         c)	Specific time of jobs
+         d)	Payoff of jobs
 
 
-
-
-
-###User Requirements
-* [Requirement Analysis](https://drive.google.com/file/d/0B91NZ86jRkAydmZSZkRxUXE4QlU/view?usp=sharing)
 
 
 ###System Requirements
