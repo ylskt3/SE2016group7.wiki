@@ -17,3 +17,5 @@ Users will register an account, login, logout.
 **Aren Wells**
 
 **Zhihao Zhang**
+* requirement analysis
+* in charge of users interface of this whole project
