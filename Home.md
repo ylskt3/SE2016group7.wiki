@@ -1,4 +1,4 @@
-# Welcome to the CS4320 Software Engineering 2016 Group 7 wiki!
+# Welcome to CS4320 Software Engineering 2016 Group 7 wiki!
 
 We are developing a web application just like LinkedIn.
 
