@@ -1,18 +1,16 @@
-Welcome to the SE2016group7 wiki!
+# Welcome to the CS4320 Software Engineering 2016 Group 7 wiki!
 
-Hi there, we should create our requirement analysis right here.
+We are developing a web application just like LinkedIn.
 
+Users will register an account, login, logout.
 
 # The Team Members
 
-### Matt Haruza
-###Yidong Sun
+**Matt Haruza**
+**Yidong Sun
 * Organize Github report
 * Wiki pages author
 
-###Trenton Thompson
-###Aren Wells
-###Zhihao Zhang
-
-##Use Case
-[Use Case Diagram](https://drive.google.com/file/d/0B03X9AuXq0EASGoyeHhJWHltT1k/view?usp=sharing)
+**Trenton Thompson
+**Aren Wells
+**Zhihao Zhang
