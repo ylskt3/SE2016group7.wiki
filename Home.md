@@ -7,10 +7,10 @@ Users will register an account, login, logout.
 # The Team Members
 
 **Matt Haruza**
-**Yidong Sun
+**Yidong Sun**
 * Organize Github report
 * Wiki pages author
 
-**Trenton Thompson
-**Aren Wells
-**Zhihao Zhang
+**Trenton Thompson**
+**Aren Wells**
+**Zhihao Zhang**
