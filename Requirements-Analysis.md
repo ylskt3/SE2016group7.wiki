@@ -29,6 +29,10 @@
         * Companies of jobs
         * Specific time of jobs
         * Payoff of jobs
+* Constraints (non-functional):
+    1.  Login and logout system.
+    2.  Data dynamically upgrading.
+
 
 
 
