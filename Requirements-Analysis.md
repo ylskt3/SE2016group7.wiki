@@ -13,14 +13,14 @@
 	2.  Employers
 
 * Step 2: Anticipated activities of each users
-	1.  For general users:
+	*   For general users:
         	* Login and logout
         	* Ability to create their own profile
         	* Upload documents (resume, photos)
         	* Searching 
         	* Personal contact information
         	* Notification from others
-       	2.  For employers:
+       	*   For employers:
         	* Login and logout
         	* Notifications from whom applied for jobs.
         	* Function of posting descriptions of available jobs or interns
