@@ -10,6 +10,17 @@
     1. Login and Logout
     2. Ability to create their own profile
     3. Upload documents (resume, photos)
+    4.	Searching 
+    5.	Personal contact information
+    6.	Notification from others
+
+* For employers:
+    1.	Login and logout
+    2.	Notifications from whom applied jobs.
+    3.	Function of posting descriptions of available jobs or interns
+    4.	Function to contact with the applicants
+
+
 
 
 
