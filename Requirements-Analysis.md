@@ -1,9 +1,16 @@
 ###Use Case
 * [Use Case Diagram](https://drive.google.com/file/d/0B03X9AuXq0EASGoyeHhJWHltT1k/view?usp=sharing)
 
-###Functional
+###Users of the software system
+* Anyone who wants to find a job
+* Employer
 
-###Non-Functional
+###Anticipated activities of users
+* For general users:
+1. Login and Logout
+2. Ability to create their own profile
+
+
 
 ###User Requirements
 * [Requirement Analysis](https://drive.google.com/file/d/0B91NZ86jRkAydmZSZkRxUXE4QlU/view?usp=sharing)
