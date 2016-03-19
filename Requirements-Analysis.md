@@ -3,7 +3,7 @@
 
 ###Users of the software system
 * Anyone who wants to find a job
-* Employer
+* Employers
 
 ###Anticipated activities of users
 * For general users:
