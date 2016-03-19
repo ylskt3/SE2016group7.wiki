@@ -13,3 +13,6 @@ Hi there, we should create our requirement analysis right here.
 ###Trenton Thompson
 ###Aren Wells
 ###Zhihao Zhang
+
+##Use Case
+[Use Case Diagram](https://drive.google.com/file/d/0B03X9AuXq0EASGoyeHhJWHltT1k/view?usp=sharing)
