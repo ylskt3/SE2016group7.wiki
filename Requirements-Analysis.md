@@ -33,9 +33,9 @@
     1.  Login and logout system.
     2.  Data dynamically upgrading.
 
-
-
-
-
-###System Requirements
+###System constraints and requirements
 * Server(Azure)
+* Internet Accessibility.
+* Pseudo-LinkedIn account
+* Portability (ios apps and android apps)
+* Users’ interfaces (good-looking, easy to use)
