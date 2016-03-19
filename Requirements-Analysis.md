@@ -8,3 +8,4 @@
 ##User Requirements
 
 ##System Requirements
+*Server(Azure)
