@@ -7,8 +7,8 @@
 
 ###Anticipated activities of users
 * For general users:
-1. Login and Logout
-2. Ability to create their own profile
+    1. Login and Logout
+    2. Ability to create their own profile
 
 
 
