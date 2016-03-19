@@ -13,7 +13,6 @@
 	2.  Employers
 
 * Step 2: Anticipated activities of each users
-
 	1. For general users:
         	* Login and logout
         	* Ability to create their own profile
