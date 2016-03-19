@@ -9,8 +9,8 @@
 * The needs for the requirements are to create a web application that allows users to find their social connections online. The main purpose of this web application is to help users build their own profile and find jobs through this convenient platform. In other words, we are about to create a pseudo- LinkedIn.
 
 * Step 1: Users of the software system
-	* Anyone who wants to find a job
-	* Employers
+	1.  Anyone who wants to find a job
+	2.  Employers
 
 * Step 2: Anticipated activities of each users
 	* For general users:
