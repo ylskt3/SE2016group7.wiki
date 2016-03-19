@@ -25,7 +25,7 @@
     1.	Account information for general users and employers (username, password)
     2.	Contents of users’ documents (resume, email, phone numbers)
     3.	Data of distribution of jobs
-         a)Locations of jobs
+         a)* Locations of jobs
          b)Companies of jobs
          c)Specific time of jobs
          d)Payoff of jobs
