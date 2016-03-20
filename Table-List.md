@@ -6,4 +6,5 @@
     - Experience
     - Education
     - Publishes
+
 * More to come following Sprint 1 and the creation of our Database...
