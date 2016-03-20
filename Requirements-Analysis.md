@@ -34,14 +34,15 @@
         * Specific time of jobs
         * Payoff of jobs
 * Constraints (non-functional):
-    1.  Login and logout system.
-    2.  Data dynamically upgrading.
+    * Login and logout system.
+    * Data dynamically upgrading.
+    * Database large enough to store user data
+    * Normalized Database (Ideally in BCNF)
+    * Internet Accessibility (support of all main web browsers)
+    * Portability (ios apps and android apps)
 
 ###System constraints and requirements
 * Entirely deployed on Azure
-* Database large enough to store user data
-* Normalized Database (Ideally in BCNF)
+* Large amount of Memory & CPU for fast processing speeds
 * Client-Server Architecture
 * Use of MVC for User Interface Architecture & System Design
-* Internet Accessibility (support of all main web browsers)
-* Portability (ios apps and android apps)
