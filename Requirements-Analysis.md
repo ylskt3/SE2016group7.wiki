@@ -1,11 +1,11 @@
 ###Use Case
 * [Use Case Diagram](https://drive.google.com/file/d/0B03X9AuXq0EASGoyeHhJWHltT1k/view?usp=sharing)
 
-###Users of the software system
+###Users
 * Basic Users (professionals, students, job seekers)
 * Businesses/Employers
 
-###Anticipated activities of users (user requirements)
+###User Requirements
 * For general users:
     1.  Login and Logout
     2.  Ability to create and update profile
