@@ -40,6 +40,8 @@
 ###System constraints and requirements
 * Entirely deployed on Azure
 * Database large enough to store user data
+* Normalized Database (Ideally in BCNF)
 * Client-Server Architecture
-* Internet Accessibility
+* Use of MVC for User Interface Architecture & System Design
+* Internet Accessibility (support of all main web browsers)
 * Portability (ios apps and android apps)
