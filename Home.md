@@ -21,7 +21,7 @@ Users will register an account, login, logout, edit their account with personal 
 * Wiki pages author
 
 **Trenton Thompson**
-* Primary author of
+* Primary author of Non-Functional Requirements
 * Secondary author/reviewer of
 
 **Aren Wells**
