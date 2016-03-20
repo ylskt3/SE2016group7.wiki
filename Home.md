@@ -2,7 +2,7 @@
 
 We are developing a web application just like LinkedIn.
 
-Users will register an account, login, logout, edit their account with personal information, and create a network.
+Users will register an account, login, logout, edit their account with personal information, and create a network. General users can search and apply for jobs posted by Employers. Employers are able to manage candidates for open positions and fill openings.
 
 # Table of Contents
 
