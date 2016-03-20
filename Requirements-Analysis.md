@@ -46,5 +46,6 @@
 * Entirely deployed on Azure (ensure compatability between all systems)
 * Large amount of Memory & CPU for fast processing speeds
 * Client-Server Architecture
+* Object Oriented Architecture
 * Direct Access File System
 * Use of MVC for User Interface Architecture & System Design
