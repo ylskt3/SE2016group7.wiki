@@ -22,7 +22,10 @@
     1.	Login and logout
     2.	Function of posting descriptions of available jobs or internships
     3.  Recruiter interface allowing for applicant management (contact, accept, decline applicants)
-    4.	Function to contact with the applicants
+    4.	Connecting businesses to the best employee candidates
+    5.  Provide a means for businesses to advertise their services to other businesses
+    6.  Ability to create a career page as a means of attracting applicants
+    7.  Allow access to data in order to improve sales or talent search
 
 ###Data and Constraints
 * For Data collections:
