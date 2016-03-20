@@ -7,17 +7,25 @@ Users will register an account, login, logout, edit their account with personal 
 # The Team Members
 
 **Matt Haruza**
+* Primary author of
+* Secondary author/reviewer of
 
 **Yidong Sun**
+* Primary author of
+* Secondary author/reviewer of
 * Organize Github report
 * Wiki pages author
 
 **Trenton Thompson**
+* Primary author of
+* Secondary author/reviewer of
 
 **Aren Wells**
 * Primary author of system requirements & table list.
 * Secondary author/reviewer of use cases & screen sketches.
 
 **Zhihao Zhang**
+* Primary author of
+* Secondary author/reviewer of
 * requirement analysis (user & functional)
 * in charge of users interface of this whole project
