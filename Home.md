@@ -15,6 +15,8 @@ Users will register an account, login, logout, edit their account with personal 
 **Trenton Thompson**
 
 **Aren Wells**
+* Primary author of system requirements & table list.
+* Secondary author/reviewer of use cases & screen sketches.
 
 **Zhihao Zhang**
 * requirement analysis
