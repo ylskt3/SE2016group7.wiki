@@ -37,13 +37,13 @@
         * Specific time of jobs
         * Payoff of jobs
 * Constraints (non-functional):
-    * Login and logout system.
-    * Data dynamically upgrading.
-    * Database large enough to store user data
-    * Normalized Database to enusre reliability (Ideally in BCNF)
-    * Internet Accessibility (support of all main web browsers)
-    * Portability (ios apps and android apps)
-    * Ensure all errors/notifications are consistently received to further ensure high reliability
+    * The software must contain an efficient sign up, login and logout system.
+    * Data in the system that is displayed will be dynamically upgrading.
+    * The softwarw will have a database large enough to store all user (General & Employer) data.
+    * A normalized database will be required to enusre reliability (Ideally in BCNF).
+    * The systems must all have Internet Accessibility (support of all main web browsers).
+    * Portability on the software will include IOS apps and Android apps.
+    * To further ensure high reliability all errors/notifications must be consistently received.
 
 ###System constraints and requirements
 * The software will be entirely deployed on Azure (ensure compatability between all systems).
