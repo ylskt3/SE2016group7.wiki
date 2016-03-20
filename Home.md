@@ -23,9 +23,9 @@ Users will register an account, login, logout, edit their account with personal 
 **Aren Wells**
 * Primary author of system requirements & table list.
 * Secondary author/reviewer of use cases & screen sketches.
+* help with user interface
 
 **Zhihao Zhang**
-* Primary author of
-* Secondary author/reviewer of
-* requirement analysis (user & functional)
+* Primary author of requirement analysis (user & functional)
+* Secondary author/reviewer of 
 * in charge of users interface of this whole project
