@@ -11,8 +11,8 @@ Users will register an account, login, logout, edit their account with personal 
 * Secondary author/reviewer of
 
 **Yidong Sun**
-* Primary author of
-* Secondary author/reviewer of
+* Primary author of use case
+* Secondary author/reviewer of functional requirement
 * Organize Github report
 * Wiki pages author
 
