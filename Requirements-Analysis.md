@@ -2,17 +2,21 @@
 * [Use Case Diagram](https://drive.google.com/file/d/0B03X9AuXq0EASGoyeHhJWHltT1k/view?usp=sharing)
 
 ###Users of the software system
-* Anyone who wants to find a job
-* Employers
+* Basic Users (professionals, students, job seekers)
+* Businesses/Employers
 
-###Anticipated activities of users
+###Anticipated activities of users (user requirements)
 * For general users:
-    1. Login and Logout
-    2. Ability to create their own profile
-    3. Upload documents (resume, photos)
-    4.	Searching 
-    5.	Personal contact information
-    6.	Notification from others
+    1.  Login and Logout
+    2.  Ability to create and update profile
+    3.  Upload documents (resume, photos)
+    4.  Searching (people, jobs, interests, companies, alumni, universities)
+    5.  Being able to keep track of who viewed your profile and get statistics on the number of views
+    6.  Notifications from companies, interests, and people you follow
+    7.  Ability to connect with people (follow, friend, like, network)
+    8.  Be able to create and manage groups
+    9.  Ability to post blogs/writings/articles and view/comment on the blogs/writings/articles of others
+    10. Communication via invitations and messages
 
 * For employers:
     1.	Login and logout
@@ -34,8 +38,8 @@
     2.  Data dynamically upgrading.
 
 ###System constraints and requirements
-* Server(Azure)
-* Internet Accessibility.
-* Pseudo-LinkedIn account
+* Entirely deployed on Azure
+* Database large enough to store user data
+* Client-Server Architecture
+* Internet Accessibility
 * Portability (ios apps and android apps)
-* Users’ interfaces (good-looking, easy to use)
