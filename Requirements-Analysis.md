@@ -43,7 +43,7 @@
     * Ensure all errors/notifications are consistently received to further ensure high reliability
 
 ###System constraints and requirements
-* Entirely deployed on Azure
+* Entirely deployed on Azure (ensure compatability between all systems)
 * Large amount of Memory & CPU for fast processing speeds
 * Client-Server Architecture
 * Use of MVC for User Interface Architecture & System Design
