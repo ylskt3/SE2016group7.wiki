@@ -19,5 +19,5 @@ Users will register an account, login, logout, edit their account with personal 
 * Secondary author/reviewer of use cases & screen sketches.
 
 **Zhihao Zhang**
-* requirement analysis
+* requirement analysis (user & functional)
 * in charge of users interface of this whole project
