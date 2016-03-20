@@ -46,9 +46,9 @@
     * Ensure all errors/notifications are consistently received to further ensure high reliability
 
 ###System constraints and requirements
-* Entirely deployed on Azure (ensure compatability between all systems)
-* Large amount of Memory & CPU for fast processing speeds
-* Client-Server Architecture
-* Object Oriented Architecture
-* Direct Access File System
-* Use of MVC for User Interface Architecture & System Design
+* The software will be entirely deployed on Azure (ensure compatability between all systems).
+* It will ideally require a large amount of Memory & CPU for fast processing speeds (i.e, data fetching).
+* The software will be implemented using a Client-Server Architecture.
+* The systems will be implemented using an Object Oriented Architecture.
+* It will require a Direct Access File System.
+* The use of MVC for User Interface Architecture & System Design will be crucial.
