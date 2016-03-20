@@ -37,10 +37,10 @@
     * Login and logout system.
     * Data dynamically upgrading.
     * Database large enough to store user data
-    * Normalized Database (Ideally in BCNF)
+    * Normalized Database to enusre reliability (Ideally in BCNF)
     * Internet Accessibility (support of all main web browsers)
     * Portability (ios apps and android apps)
-    * Ensure all errors/notifications are consistently received to ensure high reliability.
+    * Ensure all errors/notifications are consistently received to further ensure high reliability
 
 ###System constraints and requirements
 * Entirely deployed on Azure
