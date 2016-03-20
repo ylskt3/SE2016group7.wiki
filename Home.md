@@ -4,6 +4,10 @@ We are developing a web application just like LinkedIn.
 
 Users will register an account, login, logout, edit their account with personal information, and create a network.
 
+# Table of Contents
+
+* Sprint 1
+
 # The Team Members
 
 **Matt Haruza**
