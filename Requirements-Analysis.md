@@ -18,10 +18,10 @@
     9.  Ability to post blogs/writings/articles and view/comment on the blogs/writings/articles of others
     10. Communication via invitations and messages
 
-* For employers:
+* For businesses:
     1.	Login and logout
-    2.	Notifications from whom applied for jobs.
-    3.	Function of posting descriptions of available jobs or interns
+    2.	Function of posting descriptions of available jobs or internships
+    3.  Recruiter interface allowing for applicant management (contact, accept, decline applicants)
     4.	Function to contact with the applicants
 
 ###Data and Constraints
