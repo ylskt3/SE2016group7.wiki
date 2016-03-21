@@ -12,7 +12,7 @@ Users will register an account, login, logout, edit their account with personal 
 
 **Matt Haruza**
 * Primary author of user requirements & class list.
-* Secondary author/reviewer of
+* Secondary author/reviewer of system requirements and table list
 
 **Yidong Sun**
 * Primary author of use case
