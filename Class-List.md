@@ -11,31 +11,25 @@ Data:
 * Summary
 * Groups
 * Following
-* Network
+* Summary
+* Connections
 
 Functions:
 * Setters and Getters
 * Follow a group
 * Follow a person
 * Send invitation
+* Accept invitation
 * View Connections
 * View Profile
-* Update Experience
-* Update Education
-* Update Skills & Endorsements
-* Update Languages
-* Update Certifications
-* Update Groups
-* Update Followers
-
-###Network
-
-Data:
-* Members
-
-Functions:
-* Add Member
-* Remove Member
+* Edit Summary
+* Add Experience
+* Add Education
+* Add Skills & Endorsements
+* Add Languages
+* Add Certifications
+* Add Groups
+* Add Followers
 
 ###Experience
 
@@ -45,6 +39,10 @@ Data:
 * Location
 * Time Period
 * Description
+
+Functions:
+* Setters and Getters
+* Edit Experience
 
 ###Education
 
@@ -56,6 +54,10 @@ Data:
 * Activities and Societies
 * Description
 
+Functions:
+* Setters and Getters
+* Edit Education
+
 ###Volunteer
 
 Data:
@@ -64,6 +66,10 @@ Data:
 * Cause
 * Date Range
 * Description
+
+Functions:
+* Setters and Getters
+* Update Volunteer
 
 ###Skills & Endorsements
 
@@ -84,8 +90,6 @@ Data:
 
 Functions:
 * Setters and Getters
-* Add Language
-* Delete Language
 * Update Language
 
 ###Certifications
@@ -96,6 +100,10 @@ Data:
 * License Number
 * Certification URL
 * Dates
+
+Functions:
+* Setters and Getters
+* Update Certifications
 
 ###Job
 
@@ -111,9 +119,13 @@ Data:
 * Job Poster
 * Country
 * Postal Code
+* Applicants
 
 Functions:
 * Setters and Getters
+* Add Applicant
+* Reject Applicant
+* Send Message to Applicant
 
 ###Message
 
