@@ -141,3 +141,4 @@ Functions:
 * View Message
 * Delete Message
 * Save Message
+* Forward Message
