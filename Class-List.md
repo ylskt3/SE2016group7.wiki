@@ -16,6 +16,7 @@ Data:
 
 Functions:
 * Setters and Getters
+* Create account
 * Follow a group
 * Follow a person
 * Send invitation
