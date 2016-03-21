@@ -14,6 +14,8 @@ Users will register an account, login, logout, edit their account with personal 
 * Primary author of user requirements
 * Secondary author/reviewer of
 
+* Primary author of class list
+
 **Yidong Sun**
 * Primary author of use case
 * Secondary author/reviewer of functional requirement
