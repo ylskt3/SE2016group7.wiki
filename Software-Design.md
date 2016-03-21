@@ -7,4 +7,4 @@
 * Overall, will have similar setup to LinkedIn
 
 ### Software Components 
-* Still to come... Will add throughout the course of Sprint 1 and so on.
+* Still to come... Will add to this throughout the course of Sprint 1 and so on.
