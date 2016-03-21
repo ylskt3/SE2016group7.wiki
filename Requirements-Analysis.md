@@ -7,25 +7,25 @@
 
 ###User Requirements
 * For general users:
-    1.  Login and Logout
-    2.  Ability to create and update profile
-    3.  Upload documents (resume, photos)
-    4.  Searching (people, jobs, interests, companies, alumni, universities)
-    5.  Being able to keep track of who viewed your profile and get statistics on the number of views
-    6.  Notifications from companies, interests, and people you follow
-    7.  Ability to connect with people (follow, friend, like, network)
-    8.  Be able to create and manage groups
-    9.  Ability to post blogs/writings/articles and view/comment on the blogs/writings/articles of others
-    10. Communication via invitations and messages
+    1.  The user must be able to Login and Logout.
+    2.  The user has the ability to create and update his or her profile.
+    3.  The user can upload documents. (resume, photos)
+    4.  The user has the ability to search for people, jobs, interests, companies, alumni, and universities.
+    5.  The user is able to keep track of who viewed your profile and get statistics on the number of views.
+    6.  The user receives notifications from companies, interests, and people you follow.
+    7.  The user has the ability to connect with people. (follow, invite)
+    8.  The user is able to create and manage groups
+    9.  The user has the ability to post blogs/writings/articles and view/comment on the blogs/writings/articles of others
+    10. Communication via invitations and messages is available.
 
 * For businesses:
-    1.	Login and logout
-    2.	Function of posting descriptions of available jobs or internships
-    3.  Recruiter interface allowing for applicant management (contact, accept, decline applicants)
-    4.	Connecting businesses to the best employee candidates
-    5.  Provide a means for businesses to advertise their services to other businesses
-    6.  Ability to create a career page as a means of attracting applicants
-    7.  Allow access to data in order to improve sales or talent search
+    1.	Businesses can Login and logout
+    2.	Businesses have the function of posting descriptions of available jobs or internships
+    3.  Businesses have a recruiter interface allowing for applicant management (contact, accept, decline applicants)
+    4.	Connecting businesses to the best employee candidates is available
+    5.  The site provides a means for businesses to advertise their services to other businesses
+    6.  Businesses have the ability to create a career page as a means of attracting applicants
+    7.  Businesses have access to data in order to improve sales or talent search
 
 ###Data and Constraints
 * For Data collections:
