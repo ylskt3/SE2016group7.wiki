@@ -9,8 +9,33 @@ Data:
 * Postal Code
 * Industry
 * Summary
+* Groups
+* Following
+* Network
 
-###Business
+Functions:
+* Setters and Getters
+* Follow a group
+* Follow a person
+* Send invitation
+* View Connections
+* View Profile
+* Update Experience
+* Update Education
+* Update Skills & Endorsements
+* Update Languages
+* Update Certifications
+* Update Groups
+* Update Followers
+
+###Network
+
+Data:
+* Members
+
+Functions:
+* Add Member
+* Remove Member
 
 ###Experience
 
@@ -46,6 +71,32 @@ Data:
 * Skills
 * Endorsed?
 
+Functions:
+* Add Skill
+* Delete Skill
+* Endorse Skill
+
+###Languages
+
+Data:
+* Language
+* Proficiency
+
+Functions:
+* Setters and Getters
+* Add Language
+* Delete Language
+* Update Language
+
+###Certifications
+
+Data:
+* Certification Name
+* Certification Authority
+* License Number
+* Certification URL
+* Dates
+
 ###Job
 
 Data:
@@ -60,3 +111,20 @@ Data:
 * Job Poster
 * Country
 * Postal Code
+
+Functions:
+* Setters and Getters
+
+###Message
+
+Data:
+* Sender
+* Receiver
+* Subject
+* Message
+
+Functions:
+* Send Message
+* View Message
+* Delete Message
+* Save Message
