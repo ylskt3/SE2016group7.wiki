@@ -13,7 +13,6 @@ Users will register an account, login, logout, edit their account with personal 
 **Matt Haruza**
 * Primary author of user requirements
 * Secondary author/reviewer of
-
 * Primary author of class list
 
 **Yidong Sun**
