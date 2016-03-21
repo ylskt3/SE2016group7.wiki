@@ -39,16 +39,16 @@
 * Constraints (non-functional):
     * The software must contain an efficient sign up, login and logout system.
     * Data in the system that is displayed will be dynamically upgrading.
-    * The softwarw will have a database large enough to store all user (General & Employer) data.
-    * A normalized database will be required to enusre reliability (Ideally in BCNF).
+    * The software will have a database large enough to store all user (General & Employer) data.
+    * A normalized database will be required to ensure reliability (Ideally in BCNF).
     * The systems must all have Internet Accessibility (support of all main web browsers).
     * Portability on the software will include IOS apps and Android apps.
     * To further ensure high reliability all errors/notifications must be consistently received.
 
-###System constraints and requirements
-* The software will be entirely deployed on Azure (ensure compatability between all systems).
+###System Requirements
+* The software will be entirely deployed on Azure (ensure compatibility between all systems).
 * It will ideally require a large amount of Memory & CPU for fast processing speeds (i.e, data fetching).
 * The software will be implemented using a Client-Server Architecture.
 * The systems will be implemented using an Object Oriented Architecture.
-* It will require a Direct Access File System.
-* The use of MVC for User Interface Architecture & System Design will be crucial.
+* Direct Access File System is required.
+* MVC will be used for User Interface Architecture & System Design.
