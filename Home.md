@@ -11,9 +11,8 @@ Users will register an account, login, logout, edit their account with personal 
 # The Team Members
 
 **Matt Haruza**
-* Primary author of user requirements
+* Primary author of user requirements & class list.
 * Secondary author/reviewer of
-* Primary author of class list
 
 **Yidong Sun**
 * Primary author of use case
@@ -28,9 +27,9 @@ Users will register an account, login, logout, edit their account with personal 
 **Aren Wells**
 * Primary author of system requirements & table list.
 * Secondary author/reviewer of use cases & screen sketches.
-* help with user interface
+* help with user interface.
 
 **Zhihao Zhang**
-* Primary author of functional requirements
+* Primary author of functional requirements & screen sketches.
 * Secondary author/reviewer of 
 * in charge of users interface of this whole project
