@@ -22,7 +22,7 @@ Users will register an account, login, logout, edit their account with personal 
 
 **Trenton Thompson**
 * Primary author of Non-Functional Requirements
-* Secondary author/reviewer of
+* Secondary author/reviewer of user requirements and class list.
 
 **Aren Wells**
 * Primary author of system requirements & table list.
