@@ -2,6 +2,13 @@
 
 [Database tables](https://github.com/ylskt3/SE2016group7/blob/master/SEteam7DB.sql)
 
+###Testing Overview
+####Tests for Verification
+ 1. User Acceptance Testing
+ 2. Unit Testing
+ 3. Integration Testing
+ 4. Scalability Testing
+
 ###User Acceptance Testing
 ####User Requirements
 * For general users:
@@ -33,9 +40,3 @@
  3. Ensure all components set up on Azure are working and communicating correctly and can be accessed by all members of the group.
  4. Most essentially, ensure communication with the MVC is working as it should.
  5. And more which will be added if need be...
-
-* Tests for Verification
- 1. User Acceptance Testing
- 2. Unit Testing
- 3. Integration Testing
- 4. Scalability Testing
