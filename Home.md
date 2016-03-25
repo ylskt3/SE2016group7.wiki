@@ -6,7 +6,7 @@ Users will register an account, login, logout, edit their account with personal 
 
 # Table of Contents
 
-* Sprint 1
+* [Sprint 1](https://github.com/ylskt3/SE2016group7/wiki/Sprint-1)
 
 # The Team Members
 
