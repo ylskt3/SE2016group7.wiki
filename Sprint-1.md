@@ -9,8 +9,8 @@
  3. Integration Testing
  4. Scalability Testing
 
-###User Acceptance Testing
-####User Requirements
+####User Acceptance Testing
+#####User Requirements
 * For general users:
  1. Verify that a user can login with given credentials and that such credentials are stored correctly in the database. Also, verify that the same user can logout of the system and page refreshing/going back will not allow user to login back. (Ensure session variables or cookies are correctly used for this).
  2. After the creation of a profile, ensure the given profile will appear on the system and can be directed to by any user. Also, verify that info pertaining to the profile is stored correctly in the database and that all profiles follow same structure pertaining to appearance. Verify updates to profile appear to all users and corresponding data is also updated in the database. Create and update multiple profiles and snure results are consistent and correct.
@@ -32,7 +32,7 @@
  6. Verify that a career page can be created and that the structure of this page can be altered by business users. Ensure that data corresoding to the career page is successfully stored in the database.
  7. Verify that data gathering techniques successfully gather data and display this data to business users.
 
-###Integration Testing
+####Integration Testing
 
 * Integration testing will be performed in depth after the completion of Sprint 1 in the following ways:
  1. Verify the database has been successfully created and that all other components of the system can communicate with the database, and that the controller has the ability to alter data in the database.
