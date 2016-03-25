@@ -24,3 +24,18 @@
  5. Verify that businesses can successfully communicate with each other, and advertisements of services to other businesses show up as notifactions and allow the recieving business to perform an action to continue to recieve advertisments from the given business.
  6. Verify that a career page can be created and that the structure of this page can be altered by business users. Ensure that data corresoding to the career page is successfully stored in the database.
  7. Verify that data gathering techniques successfully gather data and display this data to business users.
+
+###Integration Testing
+
+* Integration testing will be performed in depth after the completion of Sprint 1 in the following ways:
+ 1. Verify the database has been successfully created and that all other components of the system can communicate with the database, and that the controller has the ability to alter data in the database.
+ 2. Verify that all changes made by the user in the controller will thus be sent to the model, and represented in the view.
+ 3. Ensure all components set up on Azure are working and communicating correctly and can be accessed by all members of the group.
+ 4. Most essentially, ensure communication with the MVC is working as it should.
+ 5. And more which will be added if need be...
+
+* Tests for Verification
+ 1. User Acceptance Testing
+ 2. Unit Testing
+ 3. Integration Testing
+ 4. Scalability Testing
