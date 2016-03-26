@@ -1,6 +1,7 @@
 ###Database
 
 [Database tables](https://github.com/ylskt3/SE2016group7/blob/master/SEteam7DB.sql)
+[Database test cases](https://github.com/ylskt3/SE2016group7/blob/master/testDB.sql)
 
 ###Testing Overview
 ####Tests for Verification
