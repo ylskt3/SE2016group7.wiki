@@ -63,11 +63,11 @@
 ####Regression Testing
 
 * Regression testing will be performed in depth after the occurrence of the first bug in the following way:
-1. Verify an error within the system.
-2. Document the bug.
-3. Apply a fix to the faulty component.
-4. Test whether the problem is fixed.
-5. If fixed document the fix otherwise repeat step 3.
-6. Test the system with the fixed component.
-7. If the system fails, based on the situation, either repeat step 1 or 3.
-8. If the system runs without error document the new version of the system.
+ 1. Verify an error within the system.
+ 2. Document the bug.
+ 3. Apply a fix to the faulty component.
+ 4. Test whether the problem is fixed.
+ 5. If fixed document the fix otherwise repeat step 3.
+ 6. Test the system with the fixed component.
+ 7. If the system fails, based on the situation, either repeat step 1 or 3.
+ 8. If the system runs without error document the new version of the system.
