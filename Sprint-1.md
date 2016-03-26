@@ -1,5 +1,7 @@
 ##Database
 
+* [ERD](https://drive.google.com/file/d/0B4Aq_FHGb-AaaUt1Tll2cDhMc0U/view?usp=sharing)
+
 * [Database tables](https://github.com/ylskt3/SE2016group7/blob/master/SEteam7DB.sql)
 
 * [Implement DB by insert data for development](https://github.com/ylskt3/SE2016group7/blob/master/testDB.sql)
