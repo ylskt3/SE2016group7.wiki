@@ -6,8 +6,8 @@ Users will register an account, login, logout, edit their account with personal 
 
 # Change Log
 
-March 25, 2016 - 10:40PM:
- Added Regression Testing Protocol.
+March 25, 2016 - 10:40PM
+* Added Regression Testing Protocol.
 
 # Table of Contents
 
