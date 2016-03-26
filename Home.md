@@ -16,7 +16,7 @@ Users will register an account, login, logout, edit their account with personal 
 
 **Yidong Sun**
 * Primary author of use case
-* Secondary author/reviewer of functional requirement
+* Secondary author/reviewer of functional requirement and table list
 * Organize Github report
 * Wiki pages author
 
