@@ -8,5 +8,5 @@
 
 * [Search page](https://github.com/ylskt3/SE2016group7/blob/master/UserInterface/Search%20page.jpg)
   
-
+* [Posted job](https://github.com/ylskt3/SE2016group7/blob/master/UserInterface/Post%20page.jpg)
 
