@@ -60,6 +60,62 @@
  4. Most essentially, ensure communication with the MVC is working as it should.
  5. And more which will be added if need be...
 
+###Unit Testing
+
+* Tests per class:
+
+####User
+1.	Verify that setters and getters establish and gather values correctly. Done by ensuring users can set a full name, username, profile picture, email, preferences, location, industry, summary, groups, followers, and connections while creating a profile for the first time. In addition, users should then be able to update all the afore mentioned values. 
+2.	Should also be able to set messages, comments, blogs and get notifications.
+3.	Ensure users can add experience, education, skills & endorsements, languages, certifications, groups, or followers. Thus the user class must be related by a “has-a” relationship to “Group” and “Follower” in the class diagram. 
+4.	Should be able to update (set and get) values in afore mentioned classes as well, as well as add them to profile.
+
+####General User
+1.	Verify that setters and getters establish and gather values correctly. Done by ensuring users can set a resume and job wishlist.
+2.	Must be related to “User” by a “is-a” relationship.
+
+####Business
+1.	Verify that setters and getters establish and gather values correctly. Done by ensuring the business class can set an advertisement, recruiter interface, and career page. Should be able to update these as well.
+2.	Must be related to “User” by a “is-a” relationship and “Job” by a “has-a” relationship.
+3.	Must be able to add a Job object.
+
+####Job
+1.	Verify that setters and getters establish and gather values correctly. Done by ensuring the job class can set industry, title, location, description of duties, experience needed, and how to apply. Must be able to update these values if need be as well.
+2.	Must be related to “Business” by a “has-a” relationship.
+
+####Experience
+1.	Verify that setters and getters establish and gather values correctly. Done by ensuring experience class can set title, location, time held, and description of duties. Experience class should be able to update all these values as well.
+2.	Must be related to “User” by a “has-a” relationship.
+
+####Previous Job
+1.	Same verification of experience setters and getters, with the addition of company name.
+2.	Verify a “is-a” relationship with “Experience”.
+
+####Previous Research/Club
+1.	Same verification of experience setters and getters, with the addition of university name.
+2.	Verify a “is-a” relationship with “Experience”.
+
+####Education
+1.	Verify that setters and getters establish and gather values correctly. Done by ensuring education class can set and update university name, dates attended, major, minor, area of emphasis, gpa.
+2.	Ensure a “has-a” relationship with “User”.
+
+####Skill
+1.	Verify that setters and getters establish and gather values correctly. Done by ensuring skill class can set and update name (potentially type).
+2.	Ensure a “has-a” relationship with “User”.
+
+####Language
+1.	Verify that setters and getters establish and gather values correctly. Done by ensuring language set name, experience level (proficiency). Should be able to update both of these values as well.
+2.	Ensure a “has-a” relationship with “User”.
+
+####Certification
+1.	Verify that setters and getters establish and gather values correctly. Done by ensuring the certification class can set name, type, authority, license number, url, and dates. Certification should be able to update these as well.
+2.	Verify a “has-a” relationship with “User”.
+
+####Message
+1.	Verify that setters and getters establish and gather values correctly. Done by ensuring the message class can set sender, receiver, subject, and body.
+2.	Verify a “has-a” relationship with “User”.
+
+
 ####Regression Testing
 
 * Regression testing will be performed in depth after the occurrence of the first bug or change in the following way:
