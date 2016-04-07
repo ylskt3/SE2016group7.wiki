@@ -10,3 +10,8 @@
   
 * [Jobs page](https://github.com/ylskt3/SE2016group7/blob/master/UserInterface/Post%20page.jpg)
 
+* [New Login Page](https://github.com/ylskt3/SE2016group7/blob/master/UserInterface/Login%20Page.png)
+
+* [New Profile Page](https://github.com/ylskt3/SE2016group7/blob/master/UserInterface/Profile%20Page.png)
+
+
