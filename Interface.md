@@ -20,4 +20,6 @@
 
 * [New Message Module](https://github.com/ylskt3/SE2016group7/blob/master/UserInterface/Message%20Module.png)
 
+* [New Jobs Page](https://github.com/ylskt3/SE2016group7/blob/master/UserInterface/Jobs%20Page.png)
+
 
