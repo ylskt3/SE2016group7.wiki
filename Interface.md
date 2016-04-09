@@ -16,4 +16,8 @@
 
 * [New Profile Modules](https://github.com/ylskt3/SE2016group7/blob/master/UserInterface/Profile%20Modules.png)
 
+* [New Connections Page](https://github.com/ylskt3/SE2016group7/blob/master/UserInterface/Connections%20Page.png)
+
+* [New Message Module](https://github.com/ylskt3/SE2016group7/blob/master/UserInterface/Message%20Module.png)
+
 
