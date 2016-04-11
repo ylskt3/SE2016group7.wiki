@@ -1,4 +1,4 @@
-##Sprint 2
+##Sprint 2 Milestone Targets
 
 ###Re-Initialization of the DML and Queries added
 [Changing logs](https://github.com/ylskt3/SE2016group7/commit/91f744997be03096822abc3d962ee282c873722a)
