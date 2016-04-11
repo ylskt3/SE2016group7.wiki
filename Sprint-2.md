@@ -37,3 +37,13 @@
 * [Search page](http://zzyrdswe.centralus.cloudapp.azure.com/group7/Userpage/search.html)
 
 * [Business creating page](http://zzyrdswe.centralus.cloudapp.azure.com/group7/Userpage/business.html)
+
+###Management of Users/Roles
+
+* Users create individual accounts upon signing up.
+
+* Users hold the ability to create a company page.
+
+* Users can add other users as co-owners of a company.
+
+* All owners of a company may edit the company's information, such as location or job listings.
