@@ -26,7 +26,7 @@
 
 [Stats page](https://github.com/ylskt3/SE2016group7/blob/master/UserInterface/Stats%20Page.png)
 
-###Our website can be viewed here
+###Our website module can be viewed here
 
 [Login and Register page](http://zzyrdswe.centralus.cloudapp.azure.com/group7/)
 
