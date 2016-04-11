@@ -25,3 +25,13 @@
 [Recruitment page](https://github.com/ylskt3/SE2016group7/blob/master/UserInterface/Recruitment%20Page.png)
 
 [Stats page](https://github.com/ylskt3/SE2016group7/blob/master/UserInterface/Stats%20Page.png)
+
+###Our website can be viewed here
+
+[Login and Register page](http://zzyrdswe.centralus.cloudapp.azure.com/group7/)
+
+[User page](http://zzyrdswe.centralus.cloudapp.azure.com/group7/Userpage/user.html)
+
+[Search page](http://zzyrdswe.centralus.cloudapp.azure.com/group7/Userpage/search.html)
+
+[Business creating page](http://zzyrdswe.centralus.cloudapp.azure.com/group7/Userpage/business.html)
