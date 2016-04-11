@@ -15,3 +15,13 @@
 [Message module page](https://github.com/ylskt3/SE2016group7/blob/master/UserInterface/Message%20Module.png)
 
 [Message page](https://github.com/ylskt3/SE2016group7/blob/master/UserInterface/Messages%20Page.png)
+
+[Notifications page](https://github.com/ylskt3/SE2016group7/blob/master/UserInterface/Notifications%20Page.png)
+
+[Profile modules page](https://github.com/ylskt3/SE2016group7/blob/master/UserInterface/Profile%20Modules.png)
+
+[Profile page](https://github.com/ylskt3/SE2016group7/blob/master/UserInterface/Profile%20Page.png)
+
+[Recruitment page](https://github.com/ylskt3/SE2016group7/blob/master/UserInterface/Recruitment%20Page.png)
+
+[Stats page](https://github.com/ylskt3/SE2016group7/blob/master/UserInterface/Stats%20Page.png)
