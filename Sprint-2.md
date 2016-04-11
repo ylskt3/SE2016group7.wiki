@@ -5,6 +5,8 @@
 
 * [ERD](https://drive.google.com/file/d/0B4Aq_FHGb-AaaUt1Tll2cDhMc0U/view?usp=sharing)
 
+* [Queries INSERT, UPDATE, DELETE php code](https://docs.google.com/document/d/1VoNLUTkkeda8KELCG2ZnkUYkrteYjpmFR8pfGZ0Z68Y/edit?usp=sharing)
+
 ###New UI design
 * [Connection page](https://github.com/ylskt3/SE2016group7/blob/master/UserInterface/Connections%20Page.png)
 
