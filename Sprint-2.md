@@ -36,4 +36,4 @@
 
 * [Search page](http://zzyrdswe.centralus.cloudapp.azure.com/group7/Userpage/search.html)
 
-[Business creating page](http://zzyrdswe.centralus.cloudapp.azure.com/group7/Userpage/business.html)
+* [Business creating page](http://zzyrdswe.centralus.cloudapp.azure.com/group7/Userpage/business.html)
