@@ -15,8 +15,8 @@
 * Secondary author/reviewer UI mock-ups.
 
 **Aren Wells**
-* Primary author of testing documentation (revisions & edge cases).
-* Secondary author/reviewer of back-end support.
+* Primary author of testing documentation (revisions & edge cases) & back-end support (database code).
+* Secondary author/reviewer of back-end support (PHP code).
 
 **Zhihao Zhang**
 * Primary author of building the UI.
