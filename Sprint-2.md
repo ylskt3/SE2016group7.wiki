@@ -1,5 +1,28 @@
 ##Sprint 2 Milestone Targets
 
+###Drilled Down Tasks
+
+**Matt Haruza**
+* Primary author of UI design and database tables.
+
+**Yidong Sun**
+* Primary author of Queries.
+* Secondary author/reviewer of ERD, Stub Call and Database Table.
+* Organize Github report
+* Wiki pages author
+
+**Trenton Thompson**
+* Primary author of Management of users / roles.
+* Secondary author/reviewer of Database Table.
+
+**Aren Wells**
+* Primary author of Queries.
+* Secondary author/reviewer ERD.
+
+**Zhihao Zhang**
+* Primary author of Stub Call and Website.
+* Secondary author/reviewer of UI design.
+
 ###Re-Initialization of the DML and Queries added
 * [Changing logs](https://github.com/ylskt3/SE2016group7/commit/91f744997be03096822abc3d962ee282c873722a)
 
