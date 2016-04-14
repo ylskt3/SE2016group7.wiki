@@ -15,7 +15,7 @@
 * Secondary author/reviewer 
 
 **Aren Wells**
-* Primary author of 
+* Primary author of back-end support: i.e, database & PHP-related code.
 * Secondary author/reviewer of
 
 **Zhihao Zhang**
