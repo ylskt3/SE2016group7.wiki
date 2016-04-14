@@ -3,7 +3,7 @@
 ###Drilled Down Tasks
 
 **Matt Haruza**
-* Primary author of 
+* Primary author of UI mock-ups.
 * Secondary author/reviewer of 
 
 **Yidong Sun**
