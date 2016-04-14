@@ -19,5 +19,5 @@
 * Secondary author/reviewer of
 
 **Zhihao Zhang**
-* Primary author of 
-* Secondary author/reviewer of 
+* Primary author of building the UI.
+* Secondary author/reviewer of back-end support.
