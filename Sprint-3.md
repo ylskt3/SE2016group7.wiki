@@ -8,7 +8,7 @@
 
 **Yidong Sun**
 * Primary author of Organize Github report and Wiki pages author.
-* Secondary author/reviewer of 
+* Secondary author/reviewer of building the UI and back-end support.
 
 **Trenton Thompson**
 * Primary author of 
