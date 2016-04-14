@@ -4,12 +4,11 @@
 
 **Matt Haruza**
 * Primary author of UI design and database tables.
+* Secondary author/reviewer of ERD.
 
 **Yidong Sun**
-* Primary author of Queries.
-* Secondary author/reviewer of ERD, Stub Call and Database Table.
-* Organize Github report
-* Wiki pages author
+* Primary author of Organize Github report and Wiki pages author.
+* Secondary author/reviewer of Queries, ERD, Stub Call and Database Table.
 
 **Trenton Thompson**
 * Primary author of Management of users / roles.
