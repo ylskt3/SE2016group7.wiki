@@ -11,8 +11,8 @@
 * Secondary author/reviewer of building the UI and back-end support.
 
 **Trenton Thompson**
-* Primary author of 
-* Secondary author/reviewer 
+* Primary author of data visualization.
+* Secondary author/reviewer UI mock-ups.
 
 **Aren Wells**
 * Primary author of back-end support: i.e, database & PHP-related code.
