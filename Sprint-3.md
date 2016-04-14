@@ -12,7 +12,7 @@
 
 **Trenton Thompson**
 * Primary author of data visualization.
-* Secondary author/reviewer UI mock-ups.
+* Secondary author/reviewer UI mock-ups & testing documentation.
 
 **Aren Wells**
 * Primary author of testing documentation (revisions & edge cases) & back-end support (database code).
