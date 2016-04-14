@@ -15,6 +15,8 @@ March 25, 2016 - 10:40PM
 
 * [Sprint 2](https://github.com/ylskt3/SE2016group7/wiki/Sprint-2)
 
+* [Sprint 3](https://github.com/ylskt3/SE2016group7/wiki/Sprint-3)
+
 # The Team Members
 
 **Matt Haruza**
