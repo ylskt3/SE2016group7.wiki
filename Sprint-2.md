@@ -30,6 +30,10 @@
 
 * [Stats page](https://github.com/ylskt3/SE2016group7/blob/master/UserInterface/Stats%20Page.png)
 
+###User interface interaction for Stub Calls
+
+* [Stub Calls](https://docs.google.com/document/d/1BS6TNxQtELSTwxvNSnntR5NjLMyxqMrD5FJ6TG93m_o/edit?usp=sharing)
+
 ###Our website module can be viewed here
 
 * [Login and Register page](http://zzyrdswe.centralus.cloudapp.azure.com/group7/)
