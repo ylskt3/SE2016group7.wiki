@@ -7,8 +7,8 @@
 * Secondary author/reviewer of building the UI, back-end support.
 
 **Yidong Sun**
-* Primary author of Organize Github report and Wiki pages author & back-end support.
-* Secondary author/reviewer of building the UI and back-end support.
+* Primary author of Organize Github report, Wiki pages author and Back-end support (PHP code).
+* Secondary author/reviewer of building the UI and back-end support (database code).
 
 **Trenton Thompson**
 * Primary author of data visualization.
@@ -21,3 +21,7 @@
 **Zhihao Zhang**
 * Primary author of building the UI.
 * Secondary author/reviewer of back-end support.
+
+###Our website
+
+[Pseudo LinkedIn](zzyrdswe.centralus.cloudapp.azure.com/group7/)
