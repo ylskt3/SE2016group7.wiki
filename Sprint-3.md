@@ -24,4 +24,4 @@
 
 ##Our website
 
-[Pseudo LinkedIn](zzyrdswe.centralus.cloudapp.azure.com/group7/)
+[Pseudo LinkedIn] (http://zzyrdswe.centralus.cloudapp.azure.com/group7/)
