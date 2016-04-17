@@ -1,4 +1,4 @@
-##Sprint 3 Milestone Targets
+#Sprint 3 Milestone Targets
 
 ###Drilled Down Tasks
 
@@ -22,6 +22,6 @@
 * Primary author of building the UI.
 * Secondary author/reviewer of back-end support.
 
-###Our website
+##Our website
 
 [Pseudo LinkedIn](zzyrdswe.centralus.cloudapp.azure.com/group7/)
