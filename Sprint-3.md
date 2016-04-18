@@ -65,8 +65,10 @@
 
 ####Edge Cases
 
-1. User uploads image (i.e, profile picture, logo) has file size that is too big (one that takes too long for the system to load).
-2. If a profile has not been viewed then the profile views table has no entries, meaning the data visualization tool has no data to use. Also, number of views and recent views tables will be empty as well.
-3. The application deadline for a job posted by an employer expires, so it should be automatically removed.
-4. A user receives more than 10 notifications, but the notification table only has room for 10 entries.
-5. Handling searches to display results in a sorted, and not endless manner. (Also, only allowing filtered searches for related things.)
+1. User uploads image (i.e, profile picture, logo) has file size that is too big (one that takes too long for the system to load). Have a file size limit as solution.
+2. If a profile has not been viewed then the profile views table has no entries, meaning the data visualization tool has no data to use. Also, number of views and recent views tables will be empty as well. Have an empty graph as a solution.
+3. The application deadline for a job posted by an employer expires, so it should be automatically removed as a solution. 
+4. A user receives more than 10 notifications, but the notification table only has room for 10 entries. Change the make up of notifications table is currently a best solution.
+5. Handling searches to display results in a sorted, and not endless manner. (Also, only allowing filtered searches for related things.) Determine a way to handle searches, and a number of max search results per page.
+6. Have errors given for all user input that is empty when not null is a requirement.
+7. Have errors given for all user input that exceeds the max length/value of the variable in table.
