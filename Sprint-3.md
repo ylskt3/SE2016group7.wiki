@@ -41,8 +41,6 @@
 
 * [Simplified Messages Page.png] (https://github.com/ylskt3/SE2016group7/blob/master/UserInterface/Simplified%20Messages%20Page.png)
 
-* [Simplified Messages Page.png] (https://github.com/ylskt3/SE2016group7/blob/master/UserInterface/Simplified%20Messages%20Page.png)
-
 * [Simplified Notifications Page.png] (https://github.com/ylskt3/SE2016group7/blob/master/UserInterface/Simplified%20Notifications%20Page.png)
 
 * [Simplified Profile Page.png] (https://github.com/ylskt3/SE2016group7/blob/master/UserInterface/Simplified%20Profile%20Page.png)
