@@ -60,3 +60,7 @@
 ###Data Visualization
 
 [The Plans](https://docs.google.com/document/d/1norv3zwyvIpunYMPF4veGL7XGBWJr-xgdGaBiG_uWE8/edit)
+
+###Testing Documentation
+
+Edge Cases
