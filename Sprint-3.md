@@ -32,3 +32,19 @@
 * Home.page
 * Job search page
 * Create business page
+
+###New UI-mock-ups
+
+* [Simplified Connections Page.png] (https://github.com/ylskt3/SE2016group7/blob/master/UserInterface/Simplified%20Connections%20Page.png)
+
+* [Simplified Jobs Page.png] (https://github.com/ylskt3/SE2016group7/blob/master/UserInterface/Simplified%20Jobs%20Page.png)
+
+* [Simplified Messages Page.png] (https://github.com/ylskt3/SE2016group7/blob/master/UserInterface/Simplified%20Messages%20Page.png)
+
+* [Simplified Messages Page.png] (https://github.com/ylskt3/SE2016group7/blob/master/UserInterface/Simplified%20Messages%20Page.png)
+
+* [Simplified Notifications Page.png] (https://github.com/ylskt3/SE2016group7/blob/master/UserInterface/Simplified%20Notifications%20Page.png)
+
+* [Simplified Profile Page.png] (https://github.com/ylskt3/SE2016group7/blob/master/UserInterface/Simplified%20Profile%20Page.png)
+
+* [Simplified Stats Page.png] (https://github.com/ylskt3/SE2016group7/blob/master/UserInterface/Simplified%20Stats%20Page.png)
