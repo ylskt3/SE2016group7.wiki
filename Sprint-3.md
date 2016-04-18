@@ -33,6 +33,8 @@
 * Job search page
 * Create business page
 
+##Changing Logs
+
 ###New UI-mock-ups
 
 * [Simplified Connections Page.png] (https://github.com/ylskt3/SE2016group7/blob/master/UserInterface/Simplified%20Connections%20Page.png)
@@ -46,3 +48,12 @@
 * [Simplified Profile Page.png] (https://github.com/ylskt3/SE2016group7/blob/master/UserInterface/Simplified%20Profile%20Page.png)
 
 * [Simplified Stats Page.png] (https://github.com/ylskt3/SE2016group7/blob/master/UserInterface/Simplified%20Stats%20Page.png)
+
+###Website app's php, css, and html added
+
+[Website code] (https://github.com/ylskt3/SE2016group7/tree/master/Website%20code)
+
+###Database tables updates
+
+[Commit logs] (https://github.com/ylskt3/SE2016group7/commit/c12daaa5345da9aa4e1af69ae05b5d563c90a802)
+
