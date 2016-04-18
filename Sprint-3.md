@@ -81,3 +81,15 @@
 5. Handling searches to display results in a sorted, and not endless manner. (Also, only allowing filtered searches for related things.) Determine a way to handle searches, and a number of max search results per page.
 6. Have errors given for all user input that is empty when not null is a requirement.
 7. Have errors given for all user input that exceeds the max length/value of the variable in table.
+
+####Data Visualization
+
+
+1. We would like to have a bar graph to visualize the amount of views each user’s page has received for the past 30 days. Hovering over a specific bar should show the exact number of views the user’s profile received that day. This should help the user gauge how popular their own profile is, though it won’t show who exactly is viewing their profile.
+
+2. We could do the same thing with jobs or companies if we wanted to, though it would require another table to store that information, similar to how we handle profile views. Jobs with lots of views could have an icon, possibly a fire icon, to show that the job is “hot”, or popular.
+
+3. We could implement a pie graph showing which companies a user is most connected to. The graph’s slices would show the number of people associated to a particular company which the user has made a connection with.
+
+
+
