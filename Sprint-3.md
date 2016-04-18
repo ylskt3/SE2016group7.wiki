@@ -28,7 +28,7 @@
 
 ####Working pages are: 
 
-* Index page (Login, Logout, Register)
+* Index page (Login, Logout, Register). To view the pages below need to register and login. 
 * Home.page
 * Job search page
-* Create business page.
+* Create business page
