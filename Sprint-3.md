@@ -63,4 +63,10 @@
 
 ###Testing Documentation
 
-Edge Cases
+####Edge Cases
+
+1. User uploads image (i.e, profile picture, logo) has file size that is too big (one that takes too long for the system to load).
+2. If a profile has not been viewed then the profile views table has no entries, meaning the data visualization tool has no data to use. Also, number of views and recent views tables will be empty as well.
+3. The application deadline for a job posted by an employer expires, so it should be automatically removed.
+4. A user receives more than 10 notifications, but the notification table only has room for 10 entries.
+5. Handling searches to display results in a sorted, and not endless manner. (Also, only allowing filtered searches for related things.)
