@@ -4,7 +4,7 @@
 
 **Matt Haruza**
 * Primary author of UI mock-ups.
-* Secondary author/reviewer of building the UI, back-end support.
+* Secondary author/reviewer of back-end support (database code).
 
 **Yidong Sun**
 * Primary author of Organize Github report, Wiki pages author and Back-end support (PHP code).
