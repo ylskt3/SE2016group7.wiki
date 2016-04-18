@@ -57,3 +57,6 @@
 
 [Commit logs] (https://github.com/ylskt3/SE2016group7/commit/c12daaa5345da9aa4e1af69ae05b5d563c90a802)
 
+###Data Visualization
+
+[The Plans](https://docs.google.com/document/d/1norv3zwyvIpunYMPF4veGL7XGBWJr-xgdGaBiG_uWE8/edit)
