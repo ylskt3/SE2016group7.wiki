@@ -25,3 +25,10 @@
 ##Our website
 
 [Pseudo LinkedIn] (http://zzyrdswe.centralus.cloudapp.azure.com/group7/)
+
+####Working pages are: 
+
+* index page(Login, Logout, Register)
+* Home.page
+* Job search page
+* Create business page.
