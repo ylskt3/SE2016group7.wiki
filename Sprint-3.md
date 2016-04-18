@@ -55,7 +55,11 @@
 
 ###Database tables updates
 
-[Commit logs] (https://github.com/ylskt3/SE2016group7/commit/c12daaa5345da9aa4e1af69ae05b5d563c90a802)
+####Commit Logs
+
+[For user login] (https://github.com/ylskt3/SE2016group7/commit/c12daaa5345da9aa4e1af69ae05b5d563c90a802)
+[General Insert updates] (https://github.com/ylskt3/SE2016group7/commit/09893559c50b75b431349e62ad9bae713bf752f3)
+[Insert, Update, Delete queries] (https://github.com/ylskt3/SE2016group7/commit/1940326aa56923dde1823485766085083a0b5028)
 
 ###Data Visualization
 
