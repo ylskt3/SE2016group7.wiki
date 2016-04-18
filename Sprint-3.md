@@ -60,7 +60,7 @@
 * [For user login] 
 (https://github.com/ylskt3/SE2016group7/commit/c12daaa5345da9aa4e1af69ae05b5d563c90a802)
 
-* [General Insert updates] 
+* [Table creation] 
 (https://github.com/ylskt3/SE2016group7/commit/09893559c50b75b431349e62ad9bae713bf752f3)
 
 * [Insert, Update, Delete queries] 
