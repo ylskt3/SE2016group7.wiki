@@ -66,10 +66,6 @@
 * [Insert, Update, Delete queries] 
 (https://github.com/ylskt3/SE2016group7/commit/1940326aa56923dde1823485766085083a0b5028)
 
-###Data Visualization
-
-[The Plans](https://docs.google.com/document/d/1norv3zwyvIpunYMPF4veGL7XGBWJr-xgdGaBiG_uWE8/edit)
-
 ###Testing Documentation
 
 ####Edge Cases
