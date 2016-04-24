@@ -1,5 +1,13 @@
 #Sprint 4
 
+
+##Our website
+
+[Pseudo LinkedIn] (http://zzyrdswe.centralus.cloudapp.azure.com/group7/)
+
+http://zzyrdswe.centralus.cloudapp.azure.com/group7/
+
+
 ##Changing Logs
 
 1. Added security features to our website pages that no one can just enter the website link to bypass the login.
