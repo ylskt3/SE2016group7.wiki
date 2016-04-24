@@ -51,7 +51,7 @@
 
 ###Website app's php, css, and html added
 
-* [Website code] (https://github.com/ylskt3/SE2016group7/tree/master/Website%20code)
+* [Website code] (https://github.com/ylskt3/SE2016group7/tree/master/Website)
 
 ###Database tables updates
 
