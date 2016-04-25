@@ -17,3 +17,8 @@ http://zzyrdswe.centralus.cloudapp.azure.com/group7/
 3. Updated the index page, Now when a user enters an incorrect password, username, or password/username combination, it will show an Error message.
 
 4. Added animations to the index page and home page.
+
+5. Updated the contact us page, the link on the bottom of the page now are working.
+
+##Website code Links
+
