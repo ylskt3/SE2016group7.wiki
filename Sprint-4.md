@@ -20,5 +20,8 @@ http://zzyrdswe.centralus.cloudapp.azure.com/group7/
 
 5. Updated the contact us page, the link on the bottom of the page now are working.
 
-##Website code Links
+6. Updated the database table in order to work with website.
 
+##Database and website change logs
+
+https://github.com/ylskt3/SE2016group7/commit/f06c4c673152c1ef7dd6475869ca02c31bdaf9bd 
