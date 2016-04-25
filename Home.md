@@ -17,28 +17,16 @@ March 25, 2016 - 10:40PM
 
 * [Sprint 3](https://github.com/ylskt3/SE2016group7/wiki/Sprint-3)
 
+* [Sprint 4](https://github.com/ylskt3/SE2016group7/wiki/Sprint-4)
+
 # The Team Members
 
 **Matt Haruza**
-* Primary author of user requirements & class list.
-* Secondary author/reviewer of system requirements and table list
 
 **Yidong Sun**
-* Primary author of use case
-* Secondary author/reviewer of functional requirement and table list
-* Organize Github report
-* Wiki pages author
 
 **Trenton Thompson**
-* Primary author of Non-Functional Requirements
-* Secondary author/reviewer of user requirements and class list.
 
 **Aren Wells**
-* Primary author of system requirements & table list.
-* Secondary author/reviewer of use cases & screen sketches.
-* help with user interface.
 
 **Zhihao Zhang**
-* Primary author of functional requirements & screen sketches.
-* Secondary author/reviewer of 
-* in charge of users interface of this whole project
