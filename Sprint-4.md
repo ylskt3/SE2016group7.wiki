@@ -4,9 +4,9 @@
 
 **Matt Haruza**
 
-Primary author of UI mock-ups, README author.
+Primary author of README author.
 
-Secondary author/reviewer of back-end support (database code).
+Secondary author/reviewer of back-end support (database code), testing.
 
 **Yidong Sun**
 
