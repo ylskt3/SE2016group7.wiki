@@ -1,1 +1,1 @@
-![bar graph](http://i.imgur.com/Wr6q2YA.png)
+.
