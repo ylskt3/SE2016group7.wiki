@@ -12,20 +12,9 @@
     3.  The user can upload documents. (resume, photos)
     4.  The user has the ability to search for people and jobs.
     5.  The user is able to keep track of who viewed your profile and get statistics on the number of views.
-    6.  The user receives notifications from companies, interests, and people you follow.
-    7.  The user has the ability to connect with people. (follow, invite)
-    8.  The user is able to create and manage groups
-    9.  The user has the ability to post blogs/writings/articles and view/comment on the blogs/writings/articles of others
-    10. Communication via invitations and messages is available.
-
-* For businesses:
-    1.	Businesses can Login and logout
-    2.	Businesses have the function of posting descriptions of available jobs or internships
-    3.  Businesses have a recruiter interface allowing for applicant management (contact, accept, decline applicants)
-    4.	Connecting businesses to the best employee candidates is available
-    5.  The site provides a means for businesses to advertise their services to other businesses
-    6.  Businesses have the ability to create a career page as a means of attracting applicants
-    7.  Businesses have access to data in order to improve sales or talent search
+    6.  The user receives notifications.
+    7.  The user has the ability to connect with people. (follow, invite).
+    8.  The use has the function of posting descriptions of available jobs or internships.
 
 ###Data and Constraints
 * For Data collections:
