@@ -10,7 +10,7 @@
     1.  The user must be able to Login and Logout.
     2.  The user has the ability to create and update his or her profile.
     3.  The user can upload documents. (resume, photos)
-    4.  The user has the ability to search for people, jobs, interests, companies, alumni, and universities.
+    4.  The user has the ability to search for people and jobs.
     5.  The user is able to keep track of who viewed your profile and get statistics on the number of views.
     6.  The user receives notifications from companies, interests, and people you follow.
     7.  The user has the ability to connect with people. (follow, invite)
