@@ -4,7 +4,8 @@
 
 **Matt Haruza**
 
-Primary author of UI mock-ups.
+Primary author of UI mock-ups, README author.
+
 Secondary author/reviewer of back-end support (database code).
 
 **Yidong Sun**
@@ -15,11 +16,11 @@ Secondary author/reviewer of building the UI and back-end support (database code
 **Trenton Thompson**
 
 Primary author of data visualization.
-Secondary author/reviewer UI mock-ups & testing documentation.
+Secondary author/reviewer testing.
 
 **Aren Wells**
 
-Primary author of testing documentation (revisions & edge cases) & back-end support (database code).
+Primary author of testing and back-end support (database code).
 Secondary author/reviewer of back-end support (PHP code).
 
 **Zhihao Zhang**
