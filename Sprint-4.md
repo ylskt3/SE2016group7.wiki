@@ -24,4 +24,8 @@ http://zzyrdswe.centralus.cloudapp.azure.com/group7/
 
 ##Commit logs
 
-https://github.com/ylskt3/SE2016group7/commit/f06c4c673152c1ef7dd6475869ca02c31bdaf9bd 
+https://github.com/ylskt3/SE2016group7/commit/f06c4c673152c1ef7dd6475869ca02c31bdaf9bd
+
+##Data Visualization
+
+![bar graph](http://i.imgur.com/Wr6q2YA.png)
