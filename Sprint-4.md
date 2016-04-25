@@ -22,6 +22,6 @@ http://zzyrdswe.centralus.cloudapp.azure.com/group7/
 
 6. Updated the database table in order to work with website.
 
-##Database and website change logs
+##Commit logs
 
 https://github.com/ylskt3/SE2016group7/commit/f06c4c673152c1ef7dd6475869ca02c31bdaf9bd 
