@@ -65,19 +65,11 @@
 * Tests per class:
 
 #####User
- 1. Verify that setters and getters establish and gather values correctly. Done by ensuring users can set a full name, username, profile picture, email, preferences, location, industry, summary, groups, followers, and connections while creating a profile for the first time. In addition, users should then be able to update all the afore mentioned values. 
+ 1. Verify that setters and getters establish and gather values correctly. Done by ensuring users can set all profile info, connections, and jobs while creating a profile for the first time. In addition, users should then be able to update all the afore mentioned values. 
  2. Should also be able to set messages, comments, blogs and get notifications.
  3. Ensure users can add experience, education, skills & endorsements, languages, certifications, groups, or followers. Thus the user class must be related by a “has-a” relationship to “Group” and “Follower” in the class diagram. 
  4. Should be able to update (set and get) values in afore mentioned classes as well, as well as add them to profile.
-
-#####General User
- 1. Verify that setters and getters establish and gather values correctly. Done by ensuring users can set a resume and job wishlist.
- 2. Must be related to “User” by a “is-a” relationship.
-
-#####Business
- 1. Verify that setters and getters establish and gather values correctly. Done by ensuring the business class can set an advertisement, recruiter interface, and career page. Should be able to update these as well.
- 2. Must be related to “User” by a “is-a” relationship and “Job” by a “has-a” relationship.
- 3. Must be able to add a Job object.
+ 5. Must be able to add a Job object if need be.
 
 #####Job
  1. Verify that setters and getters establish and gather values correctly. Done by ensuring the job class can set industry, title, location, description of duties, experience needed, and how to apply. Must be able to update these values if need be as well.
