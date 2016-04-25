@@ -4,7 +4,7 @@
 
 **Matt Haruza**
 
-Primary author of README author.
+Primary author of README.
 
 Secondary author/reviewer of back-end support (database code), testing.
 
@@ -24,7 +24,7 @@ Secondary author/reviewer testing.
 
 Primary author of testing and back-end support (database code).
 
-Secondary author/reviewer of back-end support (PHP code).
+Secondary author/reviewer of back-end support (PHP code), README.
 
 **Zhihao Zhang**
 
